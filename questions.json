@@ -1,0 +1,17 @@
+[
+    {"q": "Do you go to bed at the same time every night?",      "reverse": true},
+    {"q": "Do you wake up at the same time every morning?",      "reverse": true},
+    {"q": "Do you feel sleepy during the day?",                  "reverse": false},
+    {"q": "Do you use your phone or screen before sleep?",       "reverse": false},
+    {"q": "Do you fall asleep within 20 minutes of lying down?", "reverse": true},
+    {"q": "Do you wake up during the night?",                    "reverse": false},
+    {"q": "Do you feel refreshed when you wake up?",             "reverse": true},
+    {"q": "Do you hit the snooze button multiple times?",        "reverse": false},
+    {"q": "Do you feel alert within 30 minutes after waking?",   "reverse": true},
+    {"q": "Do you struggle to get out of bed?",                  "reverse": false},
+    {"q": "Do you drink caffeine in the 6 hours before bed?",    "reverse": false},
+    {"q": "Do you have a consistent bedtime routine?",           "reverse": true},
+    {"q": "Do you feel mentally foggy in the morning?",          "reverse": false},
+    {"q": "Do you wake up naturally before your alarm?",         "reverse": true},
+    {"q": "Do you feel tired even after 7-8 hours of sleep?",   "reverse": false}
+]
